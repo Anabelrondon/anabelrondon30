@@ -1,0 +1,911 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anabel Rondon | Coach Realista</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            200: '#bae6fd',
+                            300: '#7dd3fc',
+                            400: '#38bdf8',
+                            500: '#0ea5e9',
+                            600: '#0284c7',
+                            700: '#0369a1',
+                            nequi: '#3c1053',
+                            nequiLight: '#ff007f',
+                            paypal: '#003087',
+                            purpleAccent: '#8b5cf6',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts: Inter & Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .serif-title {
+            font-family: 'Playfair Display', serif;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased overflow-x-hidden">
+
+    <!-- BARRA DE NAVEGACIÓN -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-brand-100 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <span class="text-2xl font-bold bg-gradient-to-r from-brand-600 to-brand-purpleAccent bg-clip-text text-transparent serif-title">
+                    Anabel Rondon
+                </span>
+                <span class="hidden sm:inline-block px-2.5 py-1 text-[10px] font-bold tracking-wider text-brand-700 bg-brand-100 rounded-full uppercase">
+                    Coach Realista
+                </span>
+            </div>
+            
+            <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-600">
+                <a href="#filosofia" class="hover:text-brand-600 transition-colors">Mi Enfoque</a>
+                <a href="#metodo-renacer" class="hover:text-brand-600 transition-colors">Método RENACER</a>
+                <a href="#carta-ventas" class="hover:text-brand-600 transition-colors">¿Cómo te ayudo?</a>
+                <a href="#diagnostico" class="hover:text-brand-600 transition-colors">Test Gratis</a>
+                <a href="#pagos" class="hover:text-brand-600 transition-colors">Pagos</a>
+            </nav>
+
+            <div class="flex items-center gap-3">
+                <a href="https://wa.me/573115827351?text=Hola%20Anabel,%20vengo%20de%20tu%20web%20y%20quiero%20conocer%20más%20sobre%20tus%20sesiones%20de%20Coaching." 
+                   target="_blank" 
+                   class="inline-flex items-center justify-center px-5 py-2.5 text-sm font-bold text-white bg-brand-600 hover:bg-brand-700 rounded-full shadow-md hover:shadow-brand-200 transition-all transform hover:-translate-y-0.5">
+                    <span>Escríbeme por WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- SECCIÓN HERO (PORTADA PRINCIPAL) -->
+    <section class="relative bg-gradient-to-b from-brand-50 via-white to-slate-50 py-16 lg:py-24 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+                
+                <!-- TEXTO HERO -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-100 text-brand-800 text-xs font-bold tracking-wide">
+                        <span class="w-2 h-2 rounded-full bg-brand-purpleAccent animate-ping"></span>
+                        Relaciones Sanas & Amor Propio Real
+                    </div>
+                    
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-950 tracking-tight leading-tight serif-title">
+                        Te ayudo a volver a ti<br/>
+                        para <span class="bg-gradient-to-r from-brand-600 to-brand-purpleAccent bg-clip-text text-transparent">amar mejor ❤️</span>
+                    </h1>
+                    
+                    <p class="text-lg text-slate-600 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        Soy <strong class="text-slate-900">Anabel Rondon</strong>, Coach Realista. Acompaño a mujeres y hombres a construir un amor propio indestructible, establecer límites sin culpa y reconstruir sus vidas mediante mi exclusivo <strong>Método RENACER</strong>.
+                    </p>
+
+                    <!-- Lista de enfoques rápidos basados en su bio de TikTok e Instagram -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 max-w-md mx-auto lg:mx-0 pt-2 text-left">
+                        <div class="flex items-center gap-2.5 text-sm text-slate-700 font-semibold">
+                            <span class="text-brand-500 text-lg">✨</span> Amor Propio | Relaciones Sanas
+                        </div>
+                        <div class="flex items-center gap-2.5 text-sm text-slate-700 font-semibold">
+                            <span class="text-brand-purpleAccent text-lg">🌱</span> Método RENACER Integrado
+                        </div>
+                        <div class="flex items-center gap-2.5 text-sm text-slate-700 font-semibold">
+                            <span class="text-brand-500 text-lg">🔥</span> Workshop en Vivo y Activo
+                        </div>
+                        <div class="flex items-center gap-2.5 text-sm text-slate-700 font-semibold">
+                            <span class="text-brand-purpleAccent text-lg">📱</span> Lives de Lunes a Viernes 7PM
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-4">
+                        <a href="#carta-ventas" class="w-full sm:w-auto text-center px-8 py-4 bg-slate-900 hover:bg-slate-800 text-white font-bold rounded-2xl shadow-xl transition-all duration-200 transform hover:-translate-y-1">
+                            Ver Programas de Coaching
+                        </a>
+                        <a href="#diagnostico" class="w-full sm:w-auto text-center px-8 py-4 bg-white hover:bg-brand-50 text-brand-700 border border-brand-200 font-bold rounded-2xl shadow-sm transition-all duration-200">
+                            Hacer Test de Amor Propio
+                        </a>
+                    </div>
+
+                    <!-- Enlace rápido a Lives de TikTok -->
+                    <div class="pt-6 border-t border-slate-200/80 flex flex-wrap items-center justify-center lg:justify-start gap-3">
+                        <span class="text-xs font-bold text-slate-400 uppercase tracking-widest">Transmisiones Diarias:</span>
+                        <a href="https://www.tiktok.com/@anabelrondon20" target="_blank" class="inline-flex items-center gap-2 text-xs font-bold text-brand-700 bg-brand-50 hover:bg-brand-100 px-3.5 py-1.5 rounded-full border border-brand-200/60 transition-colors">
+                            <svg class="w-4 h-4 text-brand-purpleAccent fill-current" viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.01 1.56 4.15.94 1.15 2.22 1.94 3.62 2.24v3.83c-1.35-.05-2.68-.51-3.8-1.31-.76-.55-1.39-1.28-1.85-2.12v8.43c.03 2.14-.62 4.26-1.86 5.95-1.58 2.13-4.11 3.42-6.76 3.4-2.8-.02-5.41-1.55-6.85-3.97-1.46-2.45-1.51-5.56-.12-8.05 1.25-2.25 3.59-3.71 6.16-3.85v3.83c-1.36.14-2.58.96-3.18 2.2-.6 1.25-.43 2.76.43 3.84.87 1.09 2.27 1.68 3.65 1.51 1.53-.19 2.73-1.48 2.78-3.03V0h1.47z"/></svg>
+                            @anabelrondon20 (Lunes a Viernes 7:00 PM Colombia)
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- COLUMNA FOTO DE ANABEL -->
+                <div class="lg:col-span-5 relative flex justify-center">
+                    <!-- Decoraciones de fondo -->
+                    <div class="absolute -top-4 -left-4 w-72 h-72 bg-brand-200 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-pulse"></div>
+                    <div class="absolute -bottom-10 -right-4 w-72 h-72 bg-purple-200 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-pulse" style="animation-delay: 2s;"></div>
+                    
+                    <div class="relative w-80 sm:w-96 lg:w-full max-w-md bg-white p-4 rounded-3xl shadow-2xl border border-brand-100">
+                        <div class="aspect-[3/4] rounded-2xl overflow-hidden bg-brand-50 relative group shadow-inner">
+                            <!-- Tu foto de WhatsApp cargada directamente -->
+                            <img id="profile-picture-display"
+                                 src="WhatsApp Image 2026-06-08 at 3.35.19 PM.jpeg" 
+                                 alt="Anabel Rondon - Coach Realista" 
+                                 class="w-full h-full object-cover relative z-10 block"
+                                 onerror="handleImageError(this)" />
+                            
+                            <!-- Placa sobre la imagen -->
+                            <div class="absolute bottom-4 left-4 right-4 z-20 bg-white/95 backdrop-blur-md p-3.5 rounded-xl border border-white shadow-lg">
+                                <p class="text-xs font-semibold text-brand-800">Tu Coach de Confianza</p>
+                                <p class="text-sm font-bold text-slate-900 italic">"El amor propio es tu primer límite para empezar a construir relaciones sanas."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE CANALES REALES -->
+    <section class="bg-white py-8 border-y border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <p class="text-center text-xs font-semibold uppercase tracking-wider text-slate-400 mb-6">Mis Redes Sociales Oficiales</p>
+            <div class="flex flex-wrap justify-center items-center gap-8 md:gap-16">
+                <!-- TIKTOK -->
+                <a href="https://www.tiktok.com/@anabelrondon20" target="_blank" class="flex items-center gap-2.5 text-slate-600 hover:text-slate-950 transition-colors group">
+                    <span class="p-2 bg-slate-50 rounded-lg group-hover:bg-slate-100 transition-colors">
+                        <svg class="w-5 h-5 fill-current text-slate-800" viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.01 1.56 4.15.94 1.15 2.22 1.94 3.62 2.24v3.83c-1.35-.05-2.68-.51-3.8-1.31-.76-.55-1.39-1.28-1.85-2.12v8.43c.03 2.14-.62 4.26-1.86 5.95-1.58 2.13-4.11 3.42-6.76 3.4-2.8-.02-5.41-1.55-6.85-3.97-1.46-2.45-1.51-5.56-.12-8.05 1.25-2.25 3.59-3.71 6.16-3.85v3.83c-1.36.14-2.58.96-3.18 2.2-.6 1.25-.43 2.76.43 3.84.87 1.09 2.27 1.68 3.65 1.51 1.53-.19 2.73-1.48 2.78-3.03V0h1.47z"/></svg>
+                    </span>
+                    <div class="text-left">
+                        <p class="text-[10px] text-slate-400 leading-none">SÍGUEME EN TIKTOK</p>
+                        <p class="text-sm font-bold">@anabelrondon20</p>
+                    </div>
+                </a>
+
+                <!-- INSTAGRAM -->
+                <a href="https://www.instagram.com/anabelrondoncalvo" target="_blank" class="flex items-center gap-2.5 text-slate-600 hover:text-pink-600 transition-colors group">
+                    <span class="p-2 bg-slate-50 rounded-lg group-hover:bg-pink-50 transition-colors">
+                        <svg class="w-5 h-5 fill-current text-slate-800 group-hover:text-pink-600" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                    </span>
+                    <div class="text-left">
+                        <p class="text-[10px] text-slate-400 leading-none">SÍGUEME EN INSTAGRAM</p>
+                        <p class="text-sm font-bold">@anabelrondoncalvo</p>
+                    </div>
+                </a>
+
+                <!-- FACEBOOK -->
+                <a href="https://www.facebook.com/profile.php?id=100080643793616" target="_blank" class="flex items-center gap-2.5 text-slate-600 hover:text-blue-600 transition-colors group">
+                    <span class="p-2 bg-slate-50 rounded-lg group-hover:bg-blue-50 transition-colors">
+                        <svg class="w-5 h-5 fill-current text-slate-800 group-hover:text-blue-600" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                    </span>
+                    <div class="text-left">
+                        <p class="text-[10px] text-slate-400 leading-none">CONÉCTATE EN FACEBOOK</p>
+                        <p class="text-sm font-bold">Anabel Rondon</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN: MI FILOSOFÍA DE TRABAJO (REALISTA) -->
+    <section id="filosofia" class="py-20 bg-slate-100/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-xs font-bold tracking-wider text-brand-600 uppercase font-sans">La Diferencia Radical</h2>
+                <p class="mt-2 text-3xl sm:text-4xl font-bold text-slate-900 serif-title">¿Qué hace diferente al Coaching Realista?</p>
+                <p class="mt-4 text-slate-600">
+                    Aquí no vendemos ilusiones ni afirmaciones vacías frente al espejo. Trabajamos sobre tu realidad actual con los pies en la tierra.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Tarjeta 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 bg-brand-100 rounded-xl flex items-center justify-center text-brand-600 mb-6 font-bold text-xl">
+                        01
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-950 mb-3">Cero Positividad Tóxica</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Tener un mal día está bien. Sentirse frustrado está bien. No te diré que "todo pasa por algo", te enseñaré a lidiar con la realidad y a tomar el control absoluto de tus emociones.
+                    </p>
+                </div>
+
+                <!-- Tarjeta 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 bg-brand-100 rounded-xl flex items-center justify-center text-brand-600 mb-6 font-bold text-xl">
+                        02
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-950 mb-3">Límites como Acto de Amor</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        El verdadero amor propio no es un baño de espuma. Es aprender a decir un "NO" rotundo y cómodo a las personas que drenan tu energía, incluyendo familiares, parejas o amigos de años.
+                    </p>
+                </div>
+
+                <!-- Tarjeta 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 bg-brand-100 rounded-xl flex items-center justify-center text-brand-600 mb-6 font-bold text-xl">
+                        03
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-950 mb-3">Responsabilidad Radical</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Dejamos atrás el papel de víctimas. Si estás cansado o cansada de atraer el mismo tipo de personas, analizamos qué heridas e ideas tuyas te están llevando a abrirles las puertas.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DETALLADA: MÉTODO RENACER -->
+    <section id="metodo-renacer" class="py-20 bg-gradient-to-r from-brand-900 to-slate-900 text-white bg-slate-900 relative">
+        <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-brand-800/40 via-transparent to-transparent"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brand-300 text-xs font-bold tracking-widest uppercase">Mi Metodología de Éxito</span>
+                <h2 class="text-3xl sm:text-5xl font-bold mt-2 serif-title">El Método RENACER</h2>
+                <p class="text-slate-300 mt-4 text-sm sm:text-base">
+                    Un proceso realista de 7 fases estructurado para dejar atrás la dependencia emocional y reprogramar tus relaciones desde el amor propio práctico.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- R -->
+                <div class="bg-white/5 backdrop-blur-md p-6 rounded-2xl border border-white/10 hover:border-brand-400/40 transition-all">
+                    <div class="text-3xl font-extrabold text-brand-300 mb-3">R</div>
+                    <h4 class="text-lg font-bold text-white mb-2">Reconciliación</h4>
+                    <p class="text-xs text-slate-300 leading-relaxed">Aceptar tu historia y dejar de culparte por los errores o elecciones afectivas del pasado.</p>
+                </div>
+                <!-- E -->
+                <div class="bg-white/5 backdrop-blur-md p-6 rounded-2xl border border-white/10 hover:border-brand-400/40 transition-all">
+                    <div class="text-3xl font-extrabold text-brand-300 mb-3">E</div>
+                    <h4 class="text-lg font-bold text-white mb-2">Establecer Límites</h4>
+                    <p class="text-xs text-slate-300 leading-relaxed">Aprender a decir un NO rotundo sin culpa para proteger tu tiempo y paz mental.</p>
+                </div>
+                <!-- N -->
+                <div class="bg-white/5 backdrop-blur-md p-6 rounded-2xl border border-white/10 hover:border-brand-400/40 transition-all">
+                    <div class="text-3xl font-extrabold text-brand-300 mb-3">N</div>
+                    <h4 class="text-lg font-bold text-white mb-2">Navegar Emociones</h4>
+                    <p class="text-xs text-slate-300 leading-relaxed">Gestionar la frustración, la tristeza o el enojo con realismo, sin reprimir nada.</p>
+                </div>
+                <!-- A -->
+                <div class="bg-white/5 backdrop-blur-md p-6 rounded-2xl border border-white/10 hover:border-brand-400/40 transition-all">
+                    <div class="text-3xl font-extrabold text-brand-300 mb-3">A</div>
+                    <h4 class="text-lg font-bold text-white mb-2">Autoestima Real</h4>
+                    <p class="text-xs text-slate-300 leading-relaxed">Consolidar un valor propio sólido que no dependa de si tienes pareja o aprobación ajena.</p>
+                </div>
+                <!-- C -->
+                <div class="bg-white/5 backdrop-blur-md p-6 rounded-2xl border border-white/10 hover:border-brand-400/40 transition-all">
+                    <div class="text-3xl font-extrabold text-brand-300 mb-3">C</div>
+                    <h4 class="text-lg font-bold text-white mb-2">Comunicación</h4>
+                    <p class="text-xs text-slate-300 leading-relaxed">Expresar de forma clara tus necesidades, acuerdos y descontentos sin rodeos.</p>
+                </div>
+                <!-- E -->
+                <div class="bg-white/5 backdrop-blur-md p-6 rounded-2xl border border-white/10 hover:border-brand-400/40 transition-all">
+                    <div class="text-3xl font-extrabold text-brand-300 mb-3">E</div>
+                    <h4 class="text-lg font-bold text-white mb-2">Elección Libre</h4>
+                    <p class="text-xs text-slate-300 leading-relaxed">Decidir relacionarte desde tu abundancia emocional, nunca más desde la necesidad o carencia.</p>
+                </div>
+                <!-- R -->
+                <div class="bg-white/5 backdrop-blur-md p-6 rounded-2xl border border-white/10 hover:border-brand-400/40 transition-all">
+                    <div class="text-3xl font-extrabold text-brand-300 mb-3">R</div>
+                    <h4 class="text-lg font-bold text-white mb-2">Responsabilidad</h4>
+                    <p class="text-xs text-slate-300 leading-relaxed">Tomar el control de tus decisiones y de tu vida sin esperar a que otros te salven.</p>
+                </div>
+                <!-- CTA -->
+                <div class="bg-gradient-to-br from-brand-600 to-brand-purpleAccent p-6 rounded-2xl flex flex-col justify-between">
+                    <div>
+                        <h4 class="text-lg font-bold text-white mb-2">¿Quieres aplicarlo?</h4>
+                        <p class="text-xs text-white/90 leading-relaxed">Te enseño de forma práctica a integrar este método en tus relaciones.</p>
+                    </div>
+                    <a href="#carta-ventas" class="mt-4 bg-white text-slate-900 text-center py-2.5 rounded-xl text-xs font-bold hover:bg-brand-50 transition-colors block">
+                        Comenzar Método RENACER
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN CARTA DE VENTAS (EL NÚCLEO PERSUASIVO) -->
+    <section id="carta-ventas" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Formato Carta Editorial Premium -->
+            <div class="bg-brand-50/50 rounded-3xl p-8 sm:p-12 border border-brand-100/80 shadow-sm relative">
+                
+                <!-- Encabezado de la Carta -->
+                <div class="text-center mb-10 pb-8 border-b border-brand-100">
+                    <span class="text-brand-700 text-xs font-bold tracking-widest uppercase">Carta abierta de Anabel Rondon</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 mt-2 serif-title">Para quienes se cansaron de sufrir en silencio por amor</h2>
+                </div>
+
+                <!-- Contenido de la Carta -->
+                <div class="space-y-6 text-slate-700 text-base sm:text-lg leading-relaxed">
+                    <p class="font-semibold text-slate-900">Querido lector, querida lectora:</p>
+                    
+                    <p>
+                        Mírate por un segundo. Has hecho de todo para complacer a los demás. Has perdonado cosas que juraste nunca perdonar, has guardado silencio para no causar conflictos, y has justificado comportamientos fríos bajo la excusa de que "él/ella es así".
+                    </p>
+
+                    <p>
+                        Y al final del día... <strong>¿Quién te sostiene a ti?</strong>
+                    </p>
+
+                    <p>
+                        Te has creído la mentira de que para ser amado tienes que ser indispensable, perfecto o aguantar todo. Pero la verdad es otra: <span class="bg-brand-200/50 px-1 font-semibold text-slate-950">nadie te va a dar el valor que tú mismo no te das primero.</span>
+                    </p>
+
+                    <h4 class="text-xl font-bold text-slate-900 pt-4 serif-title">¿Cómo es trabajar conmigo?</h4>
+                    <p>
+                        No te voy a dar soluciones mágicas ni recetas de felicidad instantánea. El coaching que yo practico es <strong>realista</strong>. En mis sesiones individuales nos enfocamos en:
+                    </p>
+
+                    <ul class="space-y-3.5 pl-4 border-l-4 border-brand-400 my-6">
+                        <li class="flex items-start gap-3">
+                            <svg class="w-6 h-6 text-brand-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                            <span><strong>Identificar tus Patrones:</strong> Entender por qué siempre atraes o sostienes relaciones con personas emocionalmente indisponibles.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <svg class="w-6 h-6 text-brand-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                            <span><strong>Aprender a poner límites:</strong> Desarrollar la valentía de decir "hasta aquí" sin culpa ni remordimientos.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <svg class="w-6 h-6 text-brand-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                            <span><strong>Reconstruir tu Amor Propio:</strong> Volver a ser tu prioridad absoluta para que dejes de mendigar atención y afecto.</span>
+                        </li>
+                    </ul>
+
+                    <p>
+                        Este acompañamiento es para ti si estás listo para ver la realidad de frente, responsabilizarte de tus decisiones y comenzar a tener la vida y las relaciones tranquilas que realmente mereces tener.
+                    </p>
+
+                    <!-- Caja de CTA Sesión 1-on-1 -->
+                    <div class="mt-8 p-6 bg-white rounded-2xl border border-brand-200 text-center space-y-4 shadow-sm">
+                        <p class="text-sm font-bold text-slate-500">¿Estás listo o lista para dar el primer paso hoy?</p>
+                        <h5 class="text-xl font-bold text-slate-950 font-sans">Sesión de Diagnóstico 1-on-1</h5>
+                        <p class="text-sm text-slate-600 max-w-lg mx-auto">Tengamos una primera sesión de valoración por videollamada de 30 minutos donde identificaremos el estado actual de tu amor propio y tus relaciones.</p>
+                        
+                        <div class="pt-2">
+                            <a id="btn-cta-whatsapp" href="https://wa.me/573115827351?text=Hola%20Anabel!%20Leí%20tu%20carta%20de%20ventas%20y%20quiero%20agendar%20mi%20Sesión%20de%20Diagnóstico%201-on-1." 
+                               target="_blank" 
+                               class="inline-flex items-center gap-3 px-8 py-3.5 bg-brand-600 hover:bg-brand-700 text-white font-bold rounded-xl shadow-md transition-all duration-150">
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.513 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.717-1.455L0 24zm6.59-4.846c1.6.95 3.198 1.451 4.82 1.452 5.423.003 9.837-4.407 9.84-9.83.001-2.628-1.02-5.1-2.871-6.955C16.53 1.968 14.06 .946 11.435.946c-5.43 0-9.843 4.412-9.847 9.839-.001 1.73.461 3.42 1.334 4.926L1.812 21.8l6.096-1.598-.261-.148z"/></svg>
+                                Agendar por WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Despedida / Firma de Anabel -->
+                <div class="mt-10 pt-8 border-t border-brand-100 flex flex-col sm:flex-row items-center justify-between gap-4">
+                    <div class="text-center sm:text-left">
+                        <p class="text-sm font-medium text-slate-500">Te espero del otro lado,</p>
+                        <p class="text-lg font-bold text-slate-900 serif-title">Anabel Rondon</p>
+                        <p class="text-xs text-brand-700 font-semibold">Tu Coach Realista</p>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <span class="px-3 py-1 bg-brand-100 text-brand-800 text-xs font-bold rounded-lg border border-brand-200">
+                            Amor Propio Sin Mentiras
+                        </span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN INTERACTIVA: TEST / DIAGNÓSTICO (QUIZ) -->
+    <section id="diagnostico" class="py-20 bg-brand-50/50 border-y border-brand-100/60">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-brand-700 text-xs font-bold uppercase tracking-widest bg-brand-100 px-3 py-1 rounded-full">Test de Autoevaluación</span>
+                <h2 class="text-3xl font-bold text-slate-950 mt-3 serif-title">Mide el Estado de tu Amor Propio & Relaciones</h2>
+                <p class="text-slate-600 mt-2 text-sm sm:text-base">Responde honestamente a estas 5 preguntas rápidas y descubre en qué nivel de tu proceso te encuentras actualmente.</p>
+            </div>
+
+            <!-- Caja de Contención del Quiz -->
+            <div id="quiz-container" class="bg-white p-6 sm:p-10 rounded-3xl shadow-xl border border-brand-100 max-w-2xl mx-auto">
+                <!-- Barra de Progreso -->
+                <div class="w-full bg-slate-100 h-2 rounded-full mb-8 overflow-hidden">
+                    <div id="quiz-progress" class="bg-brand-500 h-full w-1/5 transition-all duration-300"></div>
+                </div>
+
+                <!-- Preguntas -->
+                <div id="question-view">
+                    <p id="quiz-counter" class="text-xs font-semibold text-brand-600 uppercase tracking-widest mb-2">Pregunta 1 de 5</p>
+                    <h3 id="quiz-question" class="text-xl font-bold text-slate-900 mb-6 leading-snug">¿Cómo reaccionas cuando tu pareja o alguien cercano cancela planes de última hora?</h3>
+                    
+                    <div class="space-y-3" id="quiz-options">
+                        <!-- Opciones generadas por JS -->
+                    </div>
+                </div>
+
+                <!-- Pantalla de Resultados (Oculta al inicio) -->
+                <div id="result-view" class="hidden text-center space-y-6">
+                    <div class="w-20 h-20 bg-brand-100 text-brand-600 rounded-full flex items-center justify-center mx-auto text-3xl">
+                        📊
+                    </div>
+                    <h3 class="text-2xl font-bold text-slate-900 serif-title">¡Has completado tu Diagnóstico!</h3>
+                    
+                    <div class="bg-slate-50 p-6 rounded-2xl border border-slate-100">
+                        <p class="text-xs text-slate-400 font-bold uppercase tracking-wider">Tu nivel actual:</p>
+                        <p id="result-title" class="text-xl font-bold text-brand-700 mt-1">Nivel en Relaciones</p>
+                        <p id="result-description" class="text-sm text-slate-600 mt-2 leading-relaxed">Descripción del resultado obtenido...</p>
+                    </div>
+
+                    <div class="space-y-3">
+                        <p class="text-xs font-semibold text-slate-500">¿Quieres profundizar en estos resultados gratis con Anabel?</p>
+                        <a id="whatsapp-result-btn" href="#" target="_blank" class="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 bg-brand-600 hover:bg-brand-700 text-white font-bold rounded-2xl shadow-lg transition-transform duration-150 transform hover:-translate-y-0.5">
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.513 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.717-1.455L0 24zm6.59-4.846c1.6.95 3.198 1.451 4.82 1.452 5.423.003 9.837-4.407 9.84-9.83.001-2.628-1.02-5.1-2.871-6.955C16.53 1.968 14.06 .946 11.435.946c-5.43 0-9.843 4.412-9.847 9.839-.001 1.73.461 3.42 1.334 4.926L1.812 21.8l6.096-1.598-.261-.148z"/></svg>
+                            <span>Enviar resultados a Anabel</span>
+                        </a>
+                        <button onclick="restartQuiz()" class="block mx-auto text-xs text-slate-400 hover:text-slate-600 underline font-medium mt-4">Repetir Test</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN TESTIMONIOS -->
+    <section id="testimonios" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-brand-700 text-xs font-bold uppercase tracking-widest">Historias de Cambio</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 mt-2 serif-title">Testimonios de Coaching Realista</h2>
+                <p class="text-slate-600 mt-2 text-sm sm:text-base">Personas reales que se atrevieron a ver su realidad de frente y tomar el control.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Testimonio 1 -->
+                <div class="bg-slate-50 p-8 rounded-2xl border border-slate-100 flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-amber-400 mb-4 gap-1">
+                            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                        </div>
+                        <p class="text-slate-600 italic text-sm leading-relaxed">
+                            "Llegué a Anabel destrozada por una ruptura. Ella no me dijo que todo estaría bien de inmediato. Me ayudó a ver con realismo por qué había tolerado tantas cosas. Hoy tengo límites claros y me siento en paz."
+                        </p>
+                    </div>
+                    <div class="mt-6 flex items-center gap-3">
+                        <div class="w-10 h-10 bg-brand-100 rounded-full flex items-center justify-center font-bold text-brand-700 text-sm">
+                            M
+                        </div>
+                        <div>
+                            <p class="text-sm font-bold text-slate-900">Mariana S.</p>
+                            <p class="text-xs text-slate-400">Bogotá, Colombia</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonio 2 -->
+                <div class="bg-slate-50 p-8 rounded-2xl border border-slate-100 flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-amber-400 mb-4 gap-1">
+                            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                        </div>
+                        <p class="text-slate-600 italic text-sm leading-relaxed">
+                            "Como hombre sentía mucha vergüenza de admitir que no sabía poner límites en mi relación. El enfoque de Anabel es práctico, sin juicios y muy directo. Me ayudó a recuperar mi autoestima y mejorar mi comunicación."
+                        </p>
+                    </div>
+                    <div class="mt-6 flex items-center gap-3">
+                        <div class="w-10 h-10 bg-purple-100 rounded-full flex items-center justify-center font-bold text-brand-purpleAccent text-sm">
+                            J
+                        </div>
+                        <div>
+                            <p class="text-sm font-bold text-slate-900">Jorge L.</p>
+                            <p class="text-xs text-slate-400">Medellín, Colombia</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonio 3 -->
+                <div class="bg-slate-50 p-8 rounded-2xl border border-slate-100 flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-amber-400 mb-4 gap-1">
+                            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                        </div>
+                        <p class="text-slate-600 italic text-sm leading-relaxed">
+                            "Sigo a Anabel en sus transmisiones en vivo de TikTok. Decidí tomar sus sesiones individuales y fue la mejor inversión. No busca que seas perfecta, busca que seas REAL. Gracias infinitas."
+                        </p>
+                    </div>
+                    <div class="mt-6 flex items-center gap-3">
+                        <div class="w-10 h-10 bg-brand-100 rounded-full flex items-center justify-center font-bold text-brand-700 text-sm">
+                            K
+                        </div>
+                        <div>
+                            <p class="text-sm font-bold text-slate-900">Karla M.</p>
+                            <p class="text-xs text-slate-400">Cali, Colombia</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN: MÉTODOS DE PAGO -->
+    <section id="pagos" class="py-20 bg-slate-100/50 border-t border-slate-200">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-brand-700 text-xs font-bold uppercase tracking-widest bg-brand-100 px-3 py-1 rounded-full">Inscripción y Pagos</span>
+                <h2 class="text-3xl font-bold text-slate-950 mt-3 serif-title">Métodos de Pago Autorizados</h2>
+                <p class="text-slate-600 mt-2 text-sm">Realiza el pago de tus sesiones o workshops de forma rápida y segura desde Colombia o cualquier parte del mundo.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-3xl mx-auto">
+                <!-- NEQUI -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-brand-100 flex flex-col justify-between items-center text-center">
+                    <div class="space-y-4">
+                        <!-- Logo Nequi Estilizado -->
+                        <div class="inline-flex items-center gap-2 px-4 py-2 bg-brand-nequi text-white rounded-2xl font-bold text-lg select-none">
+                            <span class="text-brand-nequiLight">nequi</span>
+                        </div>
+                        <h4 class="text-xl font-bold text-slate-900">Transferencia Nequi</h4>
+                        <p class="text-xs text-slate-500 leading-relaxed">Ideal para transferencias inmediatas en Colombia. Sin comisiones extras.</p>
+                        
+                        <div class="bg-brand-50 p-4 rounded-xl border border-brand-100 inline-block">
+                            <span class="text-xs text-slate-500 block uppercase font-bold tracking-widest">Número de Cuenta Nequi:</span>
+                            <span class="text-lg font-extrabold text-brand-nequi tracking-wider">+57 311 5827351</span>
+                        </div>
+                    </div>
+                    <a href="https://wa.me/573115827351?text=Hola%20Anabel,%20ya%20tengo%20listo%20mi%20pago%20por%20Nequi.%20Quiero%20enviarte%20el%20comprobante." 
+                       target="_blank" 
+                       class="mt-6 w-full py-3 bg-brand-nequi hover:bg-slate-900 text-white font-bold rounded-xl text-xs uppercase tracking-wider transition-colors">
+                        Enviar Comprobante Nequi
+                    </a>
+                </div>
+
+                <!-- PAYPAL -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-brand-100 flex flex-col justify-between items-center text-center">
+                    <div class="space-y-4">
+                        <!-- Logo PayPal Estilizado -->
+                        <div class="inline-flex items-center gap-1.5 px-4 py-2 bg-brand-paypal text-white rounded-2xl font-black text-lg select-none italic">
+                            <span>PayPal</span>
+                        </div>
+                        <h4 class="text-xl font-bold text-slate-900">Tarjeta / PayPal Internacional</h4>
+                        <p class="text-xs text-slate-500 leading-relaxed">Ideal si te encuentras fuera de Colombia. Acepta todas las tarjetas de crédito.</p>
+                        
+                        <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 inline-block">
+                            <span class="text-xs text-slate-500 block uppercase font-bold tracking-widest">Correo de PayPal:</span>
+                            <span class="text-sm font-bold text-slate-800 break-all">anabelrondoncalvo@gmail.com</span>
+                        </div>
+                    </div>
+                    <a href="https://wa.me/573115827351?text=Hola%20Anabel,%20estoy%20fuera%20de%20Colombia%20y%20quiero%20el%20link%20de%20PayPal%20para%20pagar%20mi%20sesión." 
+                       target="_blank" 
+                       class="mt-6 w-full py-3 bg-brand-paypal hover:bg-slate-900 text-white font-bold rounded-xl text-xs uppercase tracking-wider transition-colors">
+                        Pedir Enlace de Pago PayPal
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE PREGUNTAS FRECUENTES (ACCORDION) -->
+    <section class="py-20 bg-slate-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <h2 class="text-3xl font-bold text-slate-950 serif-title">Preguntas Frecuentes</h2>
+                <p class="text-slate-600 mt-2">Respuestas claras y sinceras sobre cómo funciona el coaching.</p>
+            </div>
+
+            <div class="space-y-4">
+                <!-- FAQ 1 -->
+                <div class="bg-white rounded-xl border border-slate-200/80 overflow-hidden">
+                    <button onclick="toggleFaq(1)" class="w-full text-left p-6 font-bold text-slate-900 flex justify-between items-center hover:bg-slate-50/50 transition-colors">
+                        <span>¿Cuál es la diferencia entre terapia psicológica y este tipo de coaching?</span>
+                        <span id="faq-icon-1" class="text-brand-500 font-bold transition-transform duration-200">+</span>
+                    </button>
+                    <div id="faq-content-1" class="hidden px-6 pb-6 text-slate-600 text-sm leading-relaxed">
+                        La terapia psicológica profundiza de manera clínica en traumas del pasado y patologías. El Coaching Realista se enfoca en tu presente inmediato para diseñar acciones concretas en tu vida diaria, ayudándote a definir límites, entender tus relaciones actuales y aumentar tu amor propio desde un enfoque puramente práctico y orientativo.
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="bg-white rounded-xl border border-slate-200/80 overflow-hidden">
+                    <button onclick="toggleFaq(2)" class="w-full text-left p-6 font-bold text-slate-900 flex justify-between items-center hover:bg-slate-50/50 transition-colors">
+                        <span>¿Cuánto dura cada sesión y el proceso total?</span>
+                        <span id="faq-icon-2" class="text-brand-500 font-bold transition-transform duration-200">+</span>
+                    </button>
+                    <div id="faq-content-2" class="hidden px-6 pb-6 text-slate-600 text-sm leading-relaxed">
+                        Cada sesión de Coaching Realista dura aproximadamente 60 minutos y se realiza por videollamada. Un proceso básico suele constar de 4 a 8 sesiones, espaciadas de forma semanal o quincenal, dependiendo de la situación particular que busquemos resolver.
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="bg-white rounded-xl border border-slate-200/80 overflow-hidden">
+                    <button onclick="toggleFaq(3)" class="w-full text-left p-6 font-bold text-slate-900 flex justify-between items-center hover:bg-slate-50/50 transition-colors">
+                        <span>¿Es solo para mujeres o también para hombres?</span>
+                        <span id="faq-icon-3" class="text-brand-500 font-bold transition-transform duration-200">+</span>
+                    </button>
+                    <div id="faq-content-3" class="hidden px-6 pb-6 text-slate-600 text-sm leading-relaxed">
+                        Es totalmente para ambos. Las dinámicas de falta de amor propio y relaciones insanas no tienen género. Trabajo con mujeres y hombres dispuestos a dejar atrás la codependencia, definir límites sanos y construir una autoestima sólida y pragmática.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER Y FORMULARIO DE CONTACTO RÁPIDO -->
+    <footer class="bg-slate-950 text-slate-400 py-16 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start mb-12">
+                
+                <!-- Columna Datos de Marca -->
+                <div class="lg:col-span-4 space-y-4">
+                    <span class="text-2xl font-bold bg-gradient-to-r from-brand-300 to-brand-400 bg-clip-text text-transparent serif-title">
+                        Anabel Rondon
+                    </span>
+                    <p class="text-xs text-slate-500 max-w-sm">
+                        Espacio de desarrollo personal realista dedicado a empoderar a personas mediante el establecimiento de límites y amor propio sin rodeos.
+                    </p>
+                    <div class="pt-4 flex items-center gap-4">
+                        <a href="https://www.facebook.com/profile.php?id=100080643793616" target="_blank" class="w-10 h-10 rounded-xl bg-slate-900 hover:bg-brand-600 hover:text-white flex items-center justify-center transition-all">
+                            FB
+                        </a>
+                        <a href="https://www.instagram.com/anabelrondoncalvo" target="_blank" class="w-10 h-10 rounded-xl bg-slate-900 hover:bg-pink-600 hover:text-white flex items-center justify-center transition-all">
+                            IG
+                        </a>
+                        <a href="https://www.tiktok.com/@anabelrondon20" target="_blank" class="w-10 h-10 rounded-xl bg-slate-900 hover:bg-slate-800 hover:text-white flex items-center justify-center transition-all">
+                            TT
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Enlaces rápidos -->
+                <div class="lg:col-span-3 space-y-3">
+                    <h4 class="text-sm font-bold text-white uppercase tracking-wider">Secciones</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#filosofia" class="hover:text-brand-400 transition-colors">Mi Enfoque</a></li>
+                        <li><a href="#metodo-renacer" class="hover:text-brand-400 transition-colors">Método RENACER</a></li>
+                        <li><a href="#carta-ventas" class="hover:text-brand-400 transition-colors">Programas</a></li>
+                        <li><a href="#diagnostico" class="hover:text-brand-400 transition-colors">Test de Amor Propio</a></li>
+                    </ul>
+                </div>
+
+                <!-- Formulario de contacto integrado -->
+                <div class="lg:col-span-5 space-y-4 bg-slate-900 p-6 rounded-2xl border border-slate-800">
+                    <h4 class="text-sm font-bold text-white uppercase tracking-wider">¿Tienes alguna pregunta directa?</h4>
+                    <p class="text-xs text-slate-400">Escríbeme por aquí y tu mensaje se estructurará automáticamente para que conversemos por WhatsApp.</p>
+                    
+                    <div class="space-y-3">
+                        <input type="text" id="contact-name" placeholder="Tu Nombre completo" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-2.5 text-sm text-slate-200 focus:outline-none focus:border-brand-500 placeholder-slate-600" />
+                        
+                        <textarea id="contact-msg" rows="3" placeholder="¿Cuál es tu situación actual con tus relaciones o tu amor propio?" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-2.5 text-sm text-slate-200 focus:outline-none focus:border-brand-500 placeholder-slate-600"></textarea>
+                        
+                        <button onclick="sendQuickMessage()" class="w-full py-3 bg-brand-600 hover:bg-brand-700 text-white font-bold rounded-xl text-xs uppercase tracking-wider shadow-md hover:shadow-brand-900/40 transition-all">
+                            Enviar Mensaje Directo
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Pie de Copyright -->
+            <div class="pt-8 border-t border-slate-900 text-center text-xs text-slate-600 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <p>&copy; 2026 Anabel Rondon - Coaching Realista. Todos los derechos reservados.</p>
+                <div class="flex gap-4">
+                    <a href="https://wa.me/573115827351" class="hover:text-slate-400" target="_blank">Términos y condiciones</a>
+                    <span>•</span>
+                    <a href="https://wa.me/573115827351" class="hover:text-slate-400" target="_blank">Política de Privacidad</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BOTÓN FLOTANTE WHATSAPP -->
+    <a href="https://wa.me/573115827351?text=Hola%20Anabel,%20vengo%20de%20tu%20sitio%20web%20y%20me%20gustar%C3%ADa%20hablar%20contigo." 
+       target="_blank" 
+       class="fixed bottom-6 right-6 z-40 bg-[#25D366] hover:bg-[#20ba5a] text-white p-4 rounded-full shadow-2xl transition-all duration-150 transform hover:scale-110 flex items-center justify-center"
+       title="Escríbeme por WhatsApp">
+        <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24">
+            <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.513 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.717-1.455L0 24zm6.59-4.846c1.6.95 3.198 1.451 4.82 1.452 5.423.003 9.837-4.407 9.84-9.83.001-2.628-1.02-5.1-2.871-6.955C16.53 1.968 14.06 .946 11.435.946c-5.43 0-9.843 4.412-9.847 9.839-.001 1.73.461 3.42 1.334 4.926L1.812 21.8l6.096-1.598-.261-.148z"/>
+        </svg>
+    </a>
+
+    <!-- LÓGICA DE JAVASCRIPT -->
+    <script>
+        // --- SECCIÓN INTERACTIVA: TEST DE AUTODIAGNÓSTICO ---
+        const questions = [
+            {
+                text: "¿Cómo reaccionas cuando tu pareja o alguien cercano cancela planes de última hora sin una razón de peso?",
+                options: [
+                    { text: "Me enojo muchísimo por dentro, pero le digo que no pasa nada para no generar peleas.", score: 1 },
+                    { text: "Me culpo a mí mismo/a, pensando que quizás no quiere pasar tiempo conmigo.", score: 2 },
+                    { text: "Expreso con respeto mi molestia y reprogramamos, pero tomo nota si es un comportamiento repetitivo.", score: 3 }
+                ]
+            },
+            {
+                text: "¿Con qué frecuencia dices 'SÍ' a favores o compromisos que en realidad quieres rechazar?",
+                options: [
+                    { text: "Casi siempre. Prefiero incomodarme yo antes de que otra persona se moleste conmigo.", score: 1 },
+                    { text: "A veces, y después paso todo el día quejándome y sintiéndome culpable.", score: 2 },
+                    { text: "Rara vez. Sé poner límites y decir 'No' de manera clara y firme.", score: 3 }
+                ]
+            },
+            {
+                text: "Cuando una relación amorosa termina o se distancia, ¿qué sueles pensar?",
+                options: [
+                    { text: "'Nadie me va a volver a amar' o 'Seguro hice algo mal para arruinarlo'.", score: 1 },
+                    { text: "Trato de buscar de inmediato a alguien más para no sentir el vacío de la soledad.", score: 2 },
+                    { text: "Me duele el proceso, pero comprendo que no puedo obligar a nadie a quedarse y priorizo sanarme.", score: 3 }
+                ]
+            },
+            {
+                text: "¿Qué tanto dependes de los elogios o la aprobación de los demás para sentirte valioso/a?",
+                options: [
+                    { text: "Completamente. Si alguien me critica o me ignora, siento que no valgo nada.", score: 1 },
+                    { text: "Bastante. Constantemente busco que mi pareja o amigos validen mis decisiones.", score: 2 },
+                    { text: "Sé apreciarlos, pero mi valor propio no cambia ni se tambalea según la opinión ajena.", score: 3 }
+                ]
+            },
+            {
+                text: "¿Qué es para ti un límite en las relaciones?",
+                options: [
+                    { text: "Algo imposible de poner porque la gente que amo se va a alejar de mí.", score: 1 },
+                    { text: "Una amenaza o ultimátum que uso con desesperación cuando ya no aguanto más.", score: 2 },
+                    { text: "Una regla clara y calmada que protege mi paz mental, independientemente de cómo reaccione el otro.", score: 3 }
+                ]
+            }
+        ];
+
+        let currentQuestionIndex = 0;
+        let totalScore = 0;
+
+        function loadQuestion() {
+            const currentQuestion = questions[currentQuestionIndex];
+            
+            // Actualizar barra de progreso
+            const progressPercentage = ((currentQuestionIndex + 1) / questions.length) * 100;
+            document.getElementById('quiz-progress').style.width = `${progressPercentage}%`;
+            
+            // Actualizar textos
+            document.getElementById('quiz-counter').innerText = `Pregunta ${currentQuestionIndex + 1} de ${questions.length}`;
+            document.getElementById('quiz-question').innerText = currentQuestion.text;
+            
+            // Renderizar opciones
+            const optionsContainer = document.getElementById('quiz-options');
+            optionsContainer.innerHTML = '';
+            
+            currentQuestion.options.forEach((opt, index) => {
+                const btn = document.createElement('button');
+                btn.className = "w-full text-left p-4 rounded-xl border border-slate-200 hover:border-brand-500 hover:bg-brand-50/55 transition-all duration-150 text-sm sm:text-base text-slate-700 hover:text-brand-900 font-medium flex items-center gap-3";
+                btn.onclick = () => selectOption(opt.score);
+                btn.innerHTML = `
+                    <span class="w-6 h-6 flex items-center justify-center bg-slate-100 rounded-full text-xs font-bold text-slate-500 shrink-0 select-none">${String.fromCharCode(65 + index)}</span>
+                    <span>${opt.text}</span>
+                `;
+                optionsContainer.appendChild(btn);
+            });
+        }
+
+        function selectOption(score) {
+            totalScore += score;
+            if (currentQuestionIndex < questions.length - 1) {
+                currentQuestionIndex++;
+                loadQuestion();
+            } else {
+                showQuizResults();
+            }
+        }
+
+        function showQuizResults() {
+            document.getElementById('question-view').classList.add('hidden');
+            document.getElementById('result-view').classList.remove('hidden');
+            
+            let title = "";
+            let description = "";
+            
+            if (totalScore <= 7) {
+                title = "Alerta: Prioridad Urgente en Amor Propio ⚠️";
+                description = "Sueles complacer a todo el mundo y poner las necesidades de los demás por encima de las tuyas. Es muy probable que toleres faltas de respeto por miedo al abandono o conflicto. ¡Es hora de trabajar en tus límites reales!";
+            } else if (totalScore <= 11) {
+                title = "En Proceso de Equilibrio: Relaciones Inestables ⚖️";
+                description = "Sabes que necesitas amor propio, pero aún te cuesta mucho ponerlo en práctica cuando hay sentimientos de por medio. Constantemente dudas de ti y experimentas culpa cuando tratas de poner límites.";
+            } else {
+                title = "Estable y Realista: Amor Propio Consciente 💪";
+                description = "¡Excelente! Tienes muy claro que tu paz mental no es negociable. Sabes manejar el rechazo y prefieres sostener conversaciones difíciles antes de tolerar situaciones que vulneren tus límites.";
+            }
+
+            document.getElementById('result-title').innerText = title;
+            document.getElementById('result-description').innerText = description;
+
+            // Formatear enlace de WhatsApp para enviar el diagnóstico
+            const textToSend = `Hola Anabel! Acabo de hacer tu test de Amor Propio y Relaciones en tu web. Obtuve un puntaje de ${totalScore}/15, categorizado como: "${title}". Me gustaría agendar mi sesión de diagnóstico contigo.`;
+            const encodedText = encodeURIComponent(textToSend);
+            document.getElementById('whatsapp-result-btn').href = `https://wa.me/573115827351?text=${encodedText}`;
+        }
+
+        function restartQuiz() {
+            currentQuestionIndex = 0;
+            totalScore = 0;
+            document.getElementById('question-view').classList.remove('hidden');
+            document.getElementById('result-view').classList.add('hidden');
+            loadQuestion();
+        }
+
+        // Fallback elegante si la foto no se encuentra localmente en el servidor
+        function handleImageError(imageElement) {
+            if (!imageElement.getAttribute('data-retried')) {
+                imageElement.setAttribute('data-retried', 'true');
+                imageElement.src = "WhatsApp%20Image%202026-06-08%20at%203.35.19%20PM.jpeg";
+                return;
+            }
+            const container = imageElement.parentElement;
+            const fallbackDiv = document.createElement('div');
+            fallbackDiv.className = "absolute inset-0 bg-gradient-to-tr from-brand-200 via-brand-100 to-purple-100 flex flex-col items-center justify-center p-6 text-center z-10";
+            fallbackDiv.innerHTML = `
+                <div class="relative w-32 h-32 rounded-full overflow-hidden border-4 border-white shadow-xl mb-4 bg-purple-200 flex items-center justify-center">
+                    <span class="text-4xl">💜</span>
+                </div>
+                <span class="font-bold text-slate-800 text-lg">Anabel Rondon</span>
+                <span class="text-xs text-brand-800 bg-brand-200/80 px-2.5 py-1 rounded-full mt-1 font-bold">Coach Realista</span>
+                <p class="text-[10px] text-slate-500 mt-2 max-w-xs px-4">Si estás viendo esto en tu PC local, asegúrate de colocar el archivo HTML en la misma carpeta donde tienes tu imagen llamada "WhatsApp Image 2026-06-08 at 3.35.19 PM.jpeg".</p>
+            `;
+            container.appendChild(fallbackDiv);
+            imageElement.style.display = 'none';
+        }
+
+        // --- PREGUNTAS FRECUENTES (ACCORDION) ---
+        function toggleFaq(id) {
+            const content = document.getElementById(`faq-content-${id}`);
+            const icon = document.getElementById(`faq-icon-${id}`);
+            
+            if (content.classList.contains('hidden')) {
+                content.classList.remove('hidden');
+                icon.innerText = "−";
+                icon.classList.add('rotate-180');
+            } else {
+                content.classList.add('hidden');
+                icon.innerText = "+";
+                icon.classList.remove('rotate-180');
+            }
+        }
+
+        // --- FORMULARIO DE MENSAJE DIRECTO ---
+        function sendQuickMessage() {
+            const name = document.getElementById('contact-name').value.trim();
+            const message = document.getElementById('contact-msg').value.trim();
+
+            if (!name || !message) {
+                showToast("Por favor completa tu nombre y mensaje para poder ponernos en contacto.");
+                return;
+            }
+
+            const baseText = `Hola Anabel! Mi nombre es ${name}. Quería consultarte sobre tu Coaching Realista: "${message}"`;
+            const finalUrl = `https://wa.me/573115827351?text=${encodeURIComponent(baseText)}`;
+            window.open(finalUrl, '_blank');
+        }
+
+        // --- TOAST NOTIFICACIÓN PERSONALIZADA ---
+        function showToast(text) {
+            const toast = document.createElement('div');
+            toast.className = "fixed bottom-24 left-1/2 -translate-x-1/2 z-50 bg-slate-900 text-white px-6 py-3 rounded-xl text-sm font-semibold shadow-2xl transition-all duration-300 transform translate-y-4 opacity-0";
+            toast.innerText = text;
+            document.body.appendChild(toast);
+            
+            setTimeout(() => {
+                toast.classList.remove('translate-y-4', 'opacity-0');
+            }, 10);
+
+            setTimeout(() => {
+                toast.classList.add('translate-y-4', 'opacity-0');
+                setTimeout(() => toast.remove(), 300);
+            }, 3500);
+        }
+
+        // Inicializar
+        window.onload = function() {
+            loadQuestion();
+        }
+    </script>
+</body>
+</html>
